@@ -1,0 +1,6 @@
+{
+  "name": "Rahul & Lakshmi Priya | Wedding Invitation",
+  "description": "Royal Indian digital wedding invitation with interactive wax seal envelope reveal, classical flute and sitar music, Muhurtham and Reception schedule, and RSVP slot booking for Sri Lakshmi Convention Hall, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
